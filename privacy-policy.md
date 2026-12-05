@@ -473,7 +473,7 @@ permalink: "privacy-policy"
                                 <i class="fas fa-globe text-primary me-3"></i>
                                 <div>
                                     <strong>Website</strong>
-                                    <p class="mb-0">tanakamawere.co.zw</p>
+                                    <p class="mb-0"><a href="{{ '/' | absolute_url }}">{{ site.url | remove_first: 'https://' }}</a></p>
                                 </div>
                             </div>
                         </div>

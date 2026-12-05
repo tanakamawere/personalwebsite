@@ -1,3 +1,28 @@
 [build]
   command = "bundle install && bundle exec jekyll build"
   publish = "_site"
+
+# Keep the old hosts assigned to this site as domain aliases during the move.
+[[redirects]]
+  from = "https://tanakamawere.co.zw/*"
+  to = "https://tanakamawere.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://tanakamawere.co.zw/*"
+  to = "https://tanakamawere.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.tanakamawere.co.zw/*"
+  to = "https://tanakamawere.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.tanakamawere.co.zw/*"
+  to = "https://tanakamawere.com/:splat"
+  status = 301
+  force = true

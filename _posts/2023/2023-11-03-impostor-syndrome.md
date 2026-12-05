@@ -13,7 +13,7 @@ I suppose being a late teenager and getting into your twenties, you go into life
 
 That's what happened to me this year. I was never scared to share information with people. I'd read dozens of books a year, listen to many podcasts and read many articles on how to be the best person I could be (I still do). I would then share this information. That was one of my motivations to start this blog, to have a place to share things I found interesting with people around me, hoping it'd help. 
 
-However, events that have happened this year, many that I caused to myself, have led me to question myself more. And it has led me to question [who am I to say anything that I say?](https://tanakamawere.co.zw/thoughts/2023/10/29/by-whose-authority) I suppose this is still me reeling from the events of this year and I will eventually get back to feeling like myself and writing regardless. 
+However, events that have happened this year, many that I caused to myself, have led me to question myself more. And it has led me to question [who am I to say anything that I say?]({{ '/thoughts/2023/10/29/by-whose-authority' | relative_url }}) I suppose this is still me reeling from the events of this year and I will eventually get back to feeling like myself and writing regardless.
 
 ## It really doesn't matter
 

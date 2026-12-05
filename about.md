@@ -2,11 +2,12 @@
 layout: default
 title: About
 permalink: "/about"
-description: The person behind the medicine, code, music, and writing.
+description: About Tanaka Mawere, a Zimbabwean medical doctor, software developer, entrepreneur and musician based in Harare.
+profile_page: true
 ---
 <div class="about-journal site-shell">
   <section class="about-intro" aria-labelledby="about-title">
-    <div><p class="eyebrow"><span class="hello-dot"></span> The person behind the tabs</p><h1 id="about-title">A few different hats.<br><em>Still just me.</em><span class="sunburst" aria-hidden="true">✳</span></h1><p class="about-lead">I’m {{ site.author.name }} — a medical doctor, solutions architect, and musician based in {{ site.author.location }}.</p><p>I like making useful things, figuring things out, and following an interesting idea a little further than I probably should.</p><p>Medicine, software, music, writing. It all finds a home here. {{ site.author.bio_short }}</p><a class="journal-button" href="mailto:{{ site.author.email }}">Say hello <span aria-hidden="true">↗</span></a></div>
+    <div><p class="eyebrow"><span class="hello-dot"></span> The person behind the tabs</p><h1 id="about-title">A few different hats.<br><em>Still just me.</em><span class="sunburst" aria-hidden="true">✳</span></h1><p class="about-lead">I’m {{ site.author.name }}, a Zimbabwean medical doctor, software developer, entrepreneur and musician based in {{ site.author.location }}.</p><p>I like making useful things, figuring things out, and following an interesting idea a little further than I probably should.</p><p>Medicine, software, music, writing. It all finds a home here. {{ site.author.bio_short }}</p><a class="journal-button" href="mailto:{{ site.author.email }}">Say hello <span aria-hidden="true">↗</span></a></div>
     <figure class="about-portrait"><img src="{{ site.author.about_photo | relative_url }}" alt="Tanaka Mawere smiling" width="3264" height="2448" fetchpriority="high"><figcaption class="photo-scribble">a face to all those interests :)</figcaption></figure>
   </section>
   <section class="about-chapters" aria-labelledby="chapters-title"><div class="section-heading"><div><p class="eyebrow">Same person. Different worlds.</p><h2 id="chapters-title">The things I keep coming <em>back to.</em></h2></div></div>

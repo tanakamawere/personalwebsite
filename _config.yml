@@ -1,5 +1,5 @@
-url: "https://tanakamawere.co.zw" # the base hostname & protocol for your site, e.g. http://example.com
-description: "Medical doctor, full-stack .NET programmer and musician. Passionate about creating innovative solutions at the intersection of technology and healthcare."
+url: "https://tanakamawere.com" # the base hostname & protocol for your site, e.g. http://example.com
+description: "Tanaka Mawere is a Zimbabwean medical doctor, software developer, entrepreneur and musician based in Harare, Zimbabwe."
 
 baseurl: "/" # the subpath of your site, e.g. /blog
 title: "Tanaka Mawere"
@@ -31,6 +31,7 @@ disqus:
     # Leave shortname blank to disable comments site-wide.
     # Disable comments for any post by adding `comments: false` to that post's YAML Front Matter.
     shortname: tanakamawere
+    legacy_url: "https://tanakamawere.co.zw" # Existing Disqus thread identifiers include this domain.
 
 pagination:
   

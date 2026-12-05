@@ -1,0 +1,20 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ canonical_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ canonical_url | append: '#tanaka-mawere' | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "description": {{ site.description | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ site.author.about_photo | absolute_url | jsonify }},
+    "sameAs": [
+      "https://github.com/tanakamawere",
+      "https://www.instagram.com/tan.akamawere/",
+      "https://x.com/tanaka_mawere"
+    ]
+  }
+}
+</script>

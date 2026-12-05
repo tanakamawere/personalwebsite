@@ -1,6 +1,11 @@
+{%- assign canonical_url = page.canonical_path | default: page.url | replace: '/index.html', '/' | absolute_url -%}
+{%- capture default_title -%}{{ page.title }} - {{ site.title }}{%- endcapture -%}
+{%- assign seo_title = page.seo_title | default: default_title -%}
+{%- assign seo_description = page.description | default: site.description -%}
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta charset="utf-8">
-    <title>{{ page.title }} - {{ site.title }}</title>
+<title>{{ seo_title | escape }}</title>
+<link rel="canonical" href="{{ canonical_url | escape }}" />
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-0QPN1RF97X"></script>
@@ -14,23 +19,38 @@
 
     <!--Meta tags-->
     <!-- Primary Meta Tags -->
-<meta name="title" content="{{ page.title }} - {{ site.title }}" />
-<meta name="description" content="{{ page.description }}" />
+<meta name="title" content="{{ seo_title | escape }}" />
+<meta name="description" content="{{ seo_description | escape }}" />
 <meta name="keywords" content="{{ page.keywords }}"/>
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
-<meta property="og:url" content="{{ site.url }}{{ page.url }}" />
-<meta property="og:title" content="{{ page.title }} - {{ site.title }}" />
-<meta property="og:description" content="{{ page.description }}" />
+<meta property="og:url" content="{{ canonical_url | escape }}" />
+<meta property="og:site_name" content="{{ site.title | escape }}" />
+<meta property="og:title" content="{{ seo_title | escape }}" />
+<meta property="og:description" content="{{ seo_description | escape }}" />
 <meta property="og:image" content="{{ page.image }}" />
 
 <!-- Twitter -->
 <meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content="{{ site.url }}" />
-<meta property="twitter:title" content="{{ page.title }} - {{ site.title }}" />
-<meta property="twitter:description" content="{{ page.description }}" />
+<meta property="twitter:url" content="{{ canonical_url | escape }}" />
+<meta property="twitter:title" content="{{ seo_title | escape }}" />
+<meta property="twitter:description" content="{{ seo_description | escape }}" />
 <meta property="twitter:image" content="{{ page.image }}" />
+
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.title | jsonify }},
+  "url": {{ canonical_url | jsonify }}
+}
+</script>
+{% endif %}
+{% if page.profile_page %}
+  {% include profile-structured-data.html %}
+{% endif %}
 
 <!--Browser Toolbar Colour-->
 <meta name="theme-color" content="#eaf3fb">
