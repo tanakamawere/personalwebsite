@@ -9,6 +9,7 @@ export const site = {
   aboutPhoto: "/assets/img/about_image.jpg",
   location: "Harare, Zimbabwe",
   email: "tanaka@tanakamawere.co.zw",
+  youtubeUrl: "https://www.youtube.com/@tanakamawere",
   skills: [
     "Full-Stack Development",
     "Medical Tech",

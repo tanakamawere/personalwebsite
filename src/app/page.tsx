@@ -103,6 +103,22 @@ export default function Page() {
         </div>
       </div>
       <section
+        className="youtube-note site-shell"
+        aria-labelledby="youtube-title"
+      >
+        <div>
+          <p className="eyebrow">
+            <span className="hello-dot" aria-hidden="true" /> On video
+          </p>
+          <h2 id="youtube-title">
+            Cars, music &amp; <em>tech.</em>
+          </h2>
+        </div>
+        <a className="journal-button" href={site.youtubeUrl}>
+          Watch on YouTube <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+      <section
         className="journal-section site-shell"
         aria-labelledby="explore-title"
       >

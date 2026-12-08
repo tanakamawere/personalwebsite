@@ -78,6 +78,20 @@ a:focus-visible, button:focus-visible { outline: 3px solid #367fb8; outline-offs
 .interests-strip { border-block: 1px solid var(--rule); }
 .interests-strip > div { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding-block: 23px; font-family: 'Lora', Georgia, serif; font-size: 19px; }
 .interests-strip span[aria-hidden] { font-family: sans-serif; font-size: 18px; color: #6fa6cd; }
+.youtube-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 32px;
+  margin-block-start: clamp(24px, 4vw, 48px);
+  padding: clamp(22px, 4vw, 38px);
+  background: var(--wash);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.youtube-note .eyebrow { margin-bottom: 8px; }
+.journal-home .youtube-note h2 { font-size: clamp(28px, 3vw, 40px); }
 .journal-section { padding-block: 74px 80px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 25px; margin-bottom: 34px; }
 .section-heading .eyebrow, .about-note .eyebrow, .hello-section .eyebrow { margin-bottom: 12px; }
