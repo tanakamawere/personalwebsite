@@ -5,6 +5,10 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# This Netlify project predates the Next.js migration.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+
 # Keep the old hosts assigned to this site as domain aliases during the move.
 [[redirects]]
   from = "https://tanakamawere.co.zw/*"
