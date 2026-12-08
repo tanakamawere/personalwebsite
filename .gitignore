@@ -1,1 +1,8 @@
 _site/
+.jekyll-cache/
+.next/
+node_modules/
+.netlify/
+.migration-local/
+*.tsbuildinfo
+next-env.d.ts
