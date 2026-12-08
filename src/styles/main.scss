@@ -1,0 +1,37 @@
+@use "styles";
+@use "base";
+@use "mdstyles";
+@use "mystyles";
+@use "refresh";
+
+.portfolio-image:has(img.is-loaded) .portfolio-cover,
+.journal-post-image:has(img.is-loaded) .writing-image-note,
+.reading-image:empty,
+.project-detail-image:empty {
+  display: none;
+}
+
+.bd-mode-toggle .dropdown-menu {
+  right: 0;
+  bottom: 100%;
+  margin-bottom: .125rem;
+}
+
+.company-product-grid h3 a {
+  color: inherit;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
+
+.music-placeholder {
+  text-align: center;
+
+  img {
+    height: auto;
+    max-width: 100%;
+  }
+}
